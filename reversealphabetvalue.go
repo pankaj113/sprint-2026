@@ -1,6 +1,6 @@
 package main
 
-func ShiftBy(ch rune) rune {
+func ReverseAlphabetValue(ch rune) rune {
 
         //center the rune around lower case english alphabets
         c := ch - 'a'
