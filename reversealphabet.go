@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 const alphabet = "abcdefghijklmnopqrstuvwxyz"
 
 func ReverseAlphabet(step int) string {
@@ -18,7 +16,3 @@ func ReverseAlphabet(step int) string {
 
 	return reverse_step_alphabet
 	}
-
-func main() {
-	fmt.Println(ReverseAlphabet(-5))
-}
