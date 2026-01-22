@@ -1,5 +1,7 @@
 package main
 
+const alphabet = "abcdefghijklmnopqrstuvwxyz"
+
 func ReverseAlphabet(step int) string {
 	reverse_step_alphabet := ""
 
