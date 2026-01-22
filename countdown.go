@@ -1,19 +1,16 @@
 package main
 
-import "fmt"
+import "strconv"
 
 func Countdown(n int) string {
 	cntD := ""
 
 	for i:=n; i > 0; i -= 2 {
-		cntD += fmt.Sprintf("%d, ", i)
+		cntD += strconv.Itoa(i)
+		cntD += ", "
 	}
 
 	cntD += "0!"
 
 	return cntD
 }
-
-// func main(){
-// 	fmt.Print(Countdown(7))
-// }
