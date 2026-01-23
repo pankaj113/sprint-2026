@@ -6,6 +6,10 @@ func AlphaNumber(n int) string {
 
 	m := n
 
+	if m == 0 {
+		return "a"
+	}
+
 	if n < 0 {
 		n = (-1) * n
 		}
@@ -21,7 +25,7 @@ func AlphaNumber(n int) string {
 		n = int(n/10)
 		}
 
-	if m < 0 {
+	if m <= 0 {
 		str_map_int = "-" + str_map_int
 		}
 
