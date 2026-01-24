@@ -8,9 +8,15 @@ func SimpleStrToInt(s string) int {
 
 	length := len(r)
 
+
+
 	for i:=0; i <= length-1; i++ {
 
 		partial_val := int(r[i] - '0')
+
+		if partial_val < 0 || partial_val > 9 {
+			return 0
+		}
 
 		for j := length - i - 1; j > 0; j-- {
 			partial_val = partial_val*10
