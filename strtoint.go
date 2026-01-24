@@ -8,6 +8,12 @@ func StrToInt(s string) int {
 
 	length := len(r)
 
+	//if empty string, return 0 as invalid input
+	if length == 0 {
+		return 0
+	}
+
+	//checking if there is a leading sign
 	if r[0] == '-' || r[0] == '+' {
 
 		for i:=1; i <= length-1; i++ {
@@ -25,9 +31,11 @@ func StrToInt(s string) int {
 			val += partial_val
 		}
 
+	//changing sign for negative number
 		if r[0] == '-' {
 		  val = -1 * val
 		}
+	//case when there is no sign
 	} else {
 
 		for i:=0; i <= length-1; i++ {
