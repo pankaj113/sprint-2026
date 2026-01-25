@@ -4,11 +4,7 @@ func SimpleStrToInt(s string) int {
 
 	var val int
 
-	r := []rune(s)
-
 	length := len(r)
-
-
 
 	for i:=0; i <= length-1; i++ {
 
