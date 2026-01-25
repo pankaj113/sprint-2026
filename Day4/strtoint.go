@@ -1,12 +1,16 @@
 package main
 
+import "fmt"
+
 func StrToInt(s string) int {
 
 	var val int
 
 	r := []rune(s)
-
+	length_string := len(s)
 	length := len(r)
+	fmt.Println("length = ", length)
+	fmt.Println("length_string = ", length_string)
 
 	//if empty string, return 0 as invalid input
 	if length == 0 {
@@ -55,4 +59,8 @@ func StrToInt(s string) int {
 	}
 
 	return val
+}
+
+func main() {
+	fmt.Println(StrToInt(":)<?@😊"))
 }

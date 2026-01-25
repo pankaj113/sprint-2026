@@ -1,4 +1,4 @@
-cd ..
+
 package main
 
 func AlphaNumber(n int) string {

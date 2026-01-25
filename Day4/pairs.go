@@ -11,7 +11,7 @@ func Pairs() string {
 
 					two_two_digit_pair += fmt.Sprintf("%02d %02d", i,j)
 
-					if !(i==98 && j==99){
+					if (i<98){
 						two_two_digit_pair += ", "
 					}
 
@@ -20,6 +20,6 @@ func Pairs() string {
 	return two_two_digit_pair
 }
 
-// func main() {
-// 	fmt.Print(Pairs())
-// }
+func main() {
+	fmt.Print(Pairs())
+}
