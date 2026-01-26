@@ -20,7 +20,7 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 	length := len(arr)
 
 	// if to greater than length of array, setting to = length - 1
-	if to > length {
+	if to >= length {
 		to = length-1
 	}
 
