@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
 func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 
 	// checking if from > to, if true swapping the values
@@ -29,8 +27,4 @@ func RemoveElementsInRange(arr []float64, from, to int) []float64 {
 	modified_arr := append(arr[:from], arr[to:]...)
 
 	return modified_arr
-}
-
-func main() {
-	fmt.Println(RemoveElementsInRange([]float64{10., .8, -.4, 20., 7.7, 3.}, 10, 1))
 }
