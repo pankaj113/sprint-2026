@@ -6,6 +6,6 @@ func IsNumeric(s string) bool {
 		if val < 48 || val > 57 {
 			return false
 		}
-	return true
 	}
+	return true
 }
