@@ -6,6 +6,9 @@ package main
 
 func ToCapitalCase(s string) string {
 	r := []rune(s)
+	if len(r) == 0 {
+		return ""
+	}
 
 	capital_case_s := ""
 
@@ -14,6 +17,10 @@ func ToCapitalCase(s string) string {
 		} else {
 			capital_case_s += string(r[0])
 		}
+
+	if len(r) == 1{
+		return capital_case_s
+	}
 
 	for i := 1; i < len(r)-1; i++ {
 		if IsSymbol(r[i]) {
