@@ -12,6 +12,10 @@ func StrSplitBy(s, sep string) []string {
 
 	p := 0
 
+	if length == 0 {
+		return []string
+	}
+
 	str_slice := make([]string, 0, length)
 
 	for i := 0; i <= length - sep_length; i++ {
