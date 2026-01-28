@@ -18,7 +18,7 @@ func ToCapitalCase(s string) string {
 
 		} else {
 
-			capital_case_s += string(r[i])
+			capital_case_s += string(ToLowerCase(r[i]))
 
 		}
 
@@ -29,6 +29,13 @@ func ToCapitalCase(s string) string {
 func ToUpperCase(r rune) rune {
 	if r >=97 && r <= 122 {
 		r = r - 32
+		}
+	return r
+}
+
+func ToLowerCase(r rune) rune {
+	if r >=65 && r <= 90 {
+		r = r + 32
 		}
 	return r
 }
