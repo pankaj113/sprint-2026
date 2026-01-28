@@ -13,7 +13,7 @@ func StrSplitBy(s, sep string) []string {
 	p := 0
 
 	if length == 0 {
-		return []string
+		return []string{}
 	}
 
 	str_slice := make([]string, 0, length)
