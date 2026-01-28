@@ -10,8 +10,7 @@ func ToCapitalCase(s string) string {
 
 			capital_case_s += string(ToUpperCase(r[i]))
 
-		}	else if !(r >=97 && r <= 122) && !(r >=65 && r <= 90) && !(r >= 48 && r <= 57) && i<len(r)-1 {
-
+		}	else if !(r[i] >=97 && r[i] <= 122) && !(r[i] >=65 && r[i] <= 90) && !(r[i] >= 48 && r[i] <= 57) && i<len(r)-1 {
 			capital_case_s += string(r[i])
 			capital_case_s += string(ToUpperCase(r[i+1]))
 			i = i + 1
