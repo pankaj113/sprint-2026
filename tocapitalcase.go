@@ -1,10 +1,8 @@
 package main
 
-import "fmt"
-
-func main() {
-	fmt.Println(ToCapitalCase("Rjkqu[E[%Gywnhonvu:Wg)X2/L8vhv)Ag8fdqhnyY"))
-}
+// func main() {
+// 	fmt.Println(ToCapitalCase("Rjkqu[E[%Gywnhonvu:Wg)X2/L8vhv)Ag8fdqhnyY"))
+// }
 
 func ToCapitalCase(s string) string {
 	r := []rune(s)
