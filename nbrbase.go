@@ -1,5 +1,6 @@
 package main
 
+
 // func main(){
 // 	fmt.Println(NbrBase(-92, "coding"))
 // }
@@ -9,7 +10,7 @@ func NbrBase(n int, base string) string {
 	b := len(base)
 	result := ""
 
-	r = []rune(base)
+	r := []rune(base)
 	for _,val := range r {
 		if val == '+' || val == '-' {
 			return "NV"
