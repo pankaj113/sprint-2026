@@ -1,10 +1,5 @@
 package main
 
-import "fmt"
-func main(){
-	fmt.Println(IsLower("helo"))
-}
-
 func IsLower(s string) bool {
 	runes := []rune(s)
 	for _,val:= range runes{
@@ -13,5 +8,4 @@ func IsLower(s string) bool {
 		}
 	}
 	return true
-
 }
