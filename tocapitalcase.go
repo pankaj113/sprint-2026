@@ -1,10 +1,8 @@
 package main
 
-import "fmt"
-
-func main() {
-	fmt.Println(ToCapitalCase("Hello!     how do you Do?"))
-}
+// func main() {
+// 	fmt.Println(ToCapitalCase("Hello!     how do you Do?"))
+// }
 
 func ToCapitalCase(s string) string {
 	r := []rune(s)
