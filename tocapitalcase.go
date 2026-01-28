@@ -1,8 +1,10 @@
 package main
 
-// func main() {
-// 	fmt.Println(ToCapitalCase("Hello!     how do you Do?"))
-// }
+import "fmt"
+
+func main() {
+	fmt.Println(ToCapitalCase("Hello!     how do you Do?"))
+}
 
 func ToCapitalCase(s string) string {
 	r := []rune(s)
@@ -15,13 +17,12 @@ func ToCapitalCase(s string) string {
 			capital_case_s += string(r[0])
 		}
 
-
-	for i := 1; i < len(r); i++ {
-		if IsSymbol(r[i]) && i < len(r)-1 {
+	for i := 1; i < len(r)-1; i++ {
+		if IsSymbol(r[i]) {
 			capital_case_s += string(r[i])
 			if IsLower(r[i+1]) {
 				capital_case_s += string(ToUpperCase(r[i+1]))
-				i = i+1
+				i= i+1
 			}
 
 		} else if !IsSymbol(r[i-1])  {
@@ -30,6 +31,12 @@ func ToCapitalCase(s string) string {
 				capital_case_s += string(r[i])
 			}
 	}
+
+	if IsSymbol(r[len(r)-2]) {
+		capital_case_s += string(ToUpperCase(r[len(r)-1]))
+	} else {
+			capital_case_s += string(r[len(r) - 1])
+		}
 	return capital_case_s
 }
 
