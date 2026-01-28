@@ -1,19 +1,27 @@
 package main
 
-
 // func main(){
-// 	fmt.Println(NbrBase(-92, "coding"))
+// 	fmt.Println(NbrBase(-92, "acc"))
 // }
 
 func NbrBase(n int, base string) string {
 
 	b := len(base)
+
+	if b < 2 {
+		return "NV"
+	}
+
 	result := ""
 
 	r := []rune(base)
 
-	if b < 2 {
-		return "NV"
+	for i := 0; i < b; i++{
+		for j := i+1; j < b; j++ {
+			if r[i] == r [j] {
+				return "NV"
+			}
+		}
 	}
 
 	for _,val := range r {
