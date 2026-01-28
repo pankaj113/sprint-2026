@@ -11,6 +11,11 @@ func NbrBase(n int, base string) string {
 	result := ""
 
 	r := []rune(base)
+
+	if b < 2 {
+		return "NV"
+	}
+
 	for _,val := range r {
 		if val == '+' || val == '-' {
 			return "NV"
