@@ -7,7 +7,10 @@ type Point struct {
 }
 
 func MakePoint(x, y float32, text string) Point {
-	X: x
-	Y: y
-	Text: text
+	var p Point
+	p.X = x
+	p.Y = y
+	p.Text = text
+
+	return p
 }
