@@ -16,6 +16,8 @@ func ToThePowerRecursive(n int, power int) int{
 
 	if power < 0 {
 		return 0
+	} else if power == 0 {
+		return 1
 	}
 
 	ttp := n
